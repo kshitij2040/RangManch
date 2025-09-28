@@ -138,6 +138,7 @@ export const authOptions: NextAuthOptions = {
   pages: {
     signIn: "/auth/signin",
   },
+  secret: env.NEXTAUTH_SECRET,
 };
 
 /**
